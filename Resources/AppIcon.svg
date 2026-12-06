@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Yonder App Icon</title>
+  <desc id="desc">A minimal macOS app icon with a white letter Y on Apple system blue.</desc>
+  <rect x="100" y="100" width="824" height="824" rx="188" fill="#007AFF"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="112" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M348 346L512 528"/>
+    <path d="M676 346L512 528"/>
+    <path d="M512 528V718"/>
+  </g>
+</svg>
