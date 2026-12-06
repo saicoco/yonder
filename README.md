@@ -109,6 +109,15 @@ swift test --disable-sandbox
 ./Scripts/build-dmg.sh
 ```
 
+发布到 GitHub：
+
+```bash
+gh auth login
+./Scripts/publish-github.sh
+```
+
+脚本会创建 `yonder` 公开仓库，推送 `main`，创建 `v1.0.0` Release，并上传 DMG 与 SHA-256 校验文件。
+
 ## 图标
 
 - 可编辑 SVG 源文件：`Resources/AppIcon.svg`
